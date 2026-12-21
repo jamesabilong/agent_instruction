@@ -4,6 +4,9 @@ Current as of 2026-10-27. Historical checklists are preserved in [the archive](a
 
 ## Active work
 
+- [x] 2026-12-21 — Verify FP-58 report queue privacy against disposable PostgreSQL.
+- [ ] Keep independent reviewers available for reports involving operators.
+
 - [ ] Seller follow-ups: gallery/offer photos, optional public phone, interactive crop/assisted uploads and pending public revisions. Current profile/cover uploads and same-day weekly hours are implemented; keep future scope separate. [Scope](../docs/fp-57-profile-improvements-2026-10-27.md).
 
 - [x] October 27: implement authenticated WebSockets with reconnect/missed-message recovery, then integrate the improved seller profiles. Fresh 206/305 units, 69 messaging database and 26 messaging browser cases pass; 669 ordinary cases across seller/messaging candidates without unit double counting. [Current integrated source/evidence](../docs/fp-57-profile-improvements-2026-10-27.md), [earlier transport evidence](../docs/fp-58-websocket-upgrade-2026-10-27.md).

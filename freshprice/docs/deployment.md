@@ -1,5 +1,7 @@
 # FreshPrice Deployment And Local Operations
 
+December 21 FP-58 report privacy fix. Verify report queues with an involved operator and an independent reviewer in an isolated rehearsal. No new migration is needed.
+
 FP-57 seller-profile follow-up: [current verification](fp-57-profile-improvements-2026-10-27.md) passes exact committed production images, populated migration 42→44, restart and synthetic restore including private drafts/photos. Include the new details migration before frontend; media is stored in PostgreSQL and included in database backups, without a public uploads path. FP-58 then includes its messaging migration (45 total) and nginx upgrade dependency. Keep pilot/exemptions disabled pending authorized release.
 
 FP-57 seller review update, December 21. Release the backend before the matching frontend and reload seller tabs before editing existing drafts. Older clients omit the draft ID and their writes can fail. Verify that an independent operator can review a report hidden from the seller. These fixes require no additional migration. [Seller API changes](api-routes.md#fp-57-seller-review-changes).

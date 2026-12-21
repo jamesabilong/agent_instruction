@@ -19,6 +19,8 @@ Last consolidated: 2026-10-27. This file describes current state. Older chronolo
 
 ## Current development
 
+- 2026-12-21 — [FP-58 report privacy](../docs/api-routes.md#december-21-local-changes) verified locally. Participant operators no longer see complaint reasons or counts. The integrated working copy passed 76 messaging database and realtime cases and 28 desktop/mobile Chromium scenarios. One contact-block check timed out initially and passed twice on rerun with the same deadline. An isolated check of backend `e91566b` confirmed participant filtering, paging and independent resolution.
+
 - October 27 seller-design research informed the implemented private setup, profile/cover media, hours/location and optional website/Facebook/Instagram phase. [Historical research](../docs/seller-profile-design-research-2026-10-27.md), [implemented scope and evidence](../docs/fp-57-profile-improvements-2026-10-27.md). Gallery/offer photos, public phone and pending-public-revision editing remain future scope.
 
 - October 27 FP-58 WebSocket integration: seller/peer instant updates, reconnect and missed-message recovery are preserved with the new seller-profile UI. Current integrated source/regressions (206 backend/305 frontend units, 69 database and 26 messaging browser scenarios, lint/build) are in the [profile follow-up](../docs/fp-57-profile-improvements-2026-10-27.md). The [earlier transport checkpoint](../docs/fp-58-websocket-upgrade-2026-10-27.md) retains its original production-image evidence. FP-57 and nginx proxy remain prerequisites; Jira In Progress, production/pilot gates open and flags/exemptions disabled.

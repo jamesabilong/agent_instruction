@@ -1,5 +1,9 @@
 # FreshPrice API Routes Investigation
 
+## December 21 local changes
+
+- FP-58 `GET /api/freshprice/messages/admin/reports` excludes conversations involving the requesting operator before counting, status filtering and pagination. This applies to all report states. An uninvolved operator can review the report. Participant detail and resolution requests still return 403.
+
 FP-57 seller-profile upgrade: own resumable draft GET/PUT/DELETE/submit, revision-bound multipart avatar/cover upload, owner/operator/public processed-photo reads, and optional public business details. Legacy profile PUT preserves omitted details. [Current methods, privacy and verification](fp-57-profile-improvements-2026-10-27.md).
 
 ## FP-57 seller review changes
