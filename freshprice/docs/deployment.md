@@ -4,6 +4,8 @@ Latest rollout: 2026-10-22, FP-62/63. [Release record](fp62-fp63-deployment-2026
 
 VPS deployment verification added: 2026-10-12
 
+December 21 FP-69 wiki fixes. Deploy the backend before the matching frontend. Pause manual wiki saves and CSV imports during the transition. Older editors omit the required revision and receive 400 from the updated backend. Reload the updated editor and verify a stale tab receives 409 after another tab saves. These fixes add no migration. See the [API changes](api-routes.md#fp-69-wiki-changes).
+
 ## Confirmed production topology — 2026-10-20
 
 October 21 security update: Docker PR #25 is merged and deployed; production PostgreSQL has no published host port. The independent `freshprice-postgres-guard.service` nftables guard remains enabled/active on eth0 TCP 5432; private DB access and both apps' health pass. The initial firewall installation did not restart Docker/DB; subsequent app stack reconciliation changed the PostgreSQL task while preserving the original data volume/DB identity. Keep the guard enabled and recheck coverage if networking changes. See [security execution and recovery](postgres-security-2026-10-21.md).
