@@ -2,6 +2,14 @@
 
 FP-57 seller-profile upgrade: own resumable draft GET/PUT/DELETE/submit, revision-bound multipart avatar/cover upload, owner/operator/public processed-photo reads, and optional public business details. Legacy profile PUT preserves omitted details. [Current methods, privacy and verification](fp-57-profile-improvements-2026-10-27.md).
 
+## FP-57 seller review changes
+
+- Create a seller draft without `draftId` or `revision`. For later saves, submission and discard, send both the draft's `id` as `draftId` and its numeric `revision` in the request body. Send both as query parameters for avatar and cover uploads. Keep sending `profileRevision` on saves. A replacement draft has a new ID even if its revision starts at one. On a 409, preserve edits and reload the current draft before retrying.
+- Seller report lists and the open report count exclude cases the operator filed or that concern the operator's seller profile. Filtering applies before pagination and includes closed reports. Only an independent operator can resolve a case.
+- Website validation checks the hostname after removing one final DNS dot. Older disallowed website links are hidden on read without removing the profile or rewriting stored data.
+
+## Earlier inventory
+
 October 27 unreleased addition: FP-57 introduces `/api/freshprice/sellers` public discovery, owner application/offers and operator review/report APIs. Published in draft backend #64/frontend #60 and disabled by default. See the [complete endpoint/access/pagination contract](fp-57-seller-pilot-2026-10-27.md#apis-and-schema) and [publication evidence](fp-57-review-publication-2026-10-27.md); existing production APIs below remain the deployed baseline.
 
 > Checkout caveat (2026-10-02): September budget reliability additions below describe imported implementation notes; the current frontend/backend master checkout still has the older expense ownership/cache/pagination paths. Verify the corresponding implementation commits before relying on those additions as available APIs or schema.

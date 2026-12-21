@@ -7,6 +7,9 @@ Current as of 2026-10-27. Historical checklists are preserved in [the archive](a
 - [ ] Seller follow-ups: gallery/offer photos, optional public phone, interactive crop/assisted uploads and pending public revisions. Current profile/cover uploads and same-day weekly hours are implemented; keep future scope separate. [Scope](../docs/fp-57-profile-improvements-2026-10-27.md).
 
 - [x] October 27: complete FP-57 seller pilot and user-selected profile improvements: private draft/preview setup, owned profile/cover media, hours/landmark and business/social links. 538 seller cases, lint/build, 18 production-image browser and 14 restart/restore/operational checks pass; dependent FP-58 integration/regressions pass. [Current evidence and release limits](../docs/fp-57-profile-improvements-2026-10-27.md).
+
+- [x] 2026-12-21 — Verify [FP-57 seller review fixes](../docs/api-routes.md#fp-57-seller-review-changes) with independent reviewers, replaced drafts and local website names.
+- [ ] At release, reload seller tabs and verify draft saves, uploads and report visibility against the deployed API.
 - [ ] FP-57 release: separately authorize backend-before-frontend merge/deployment and actual production verification; identify pilot operator/support readiness before explicit enablement/Done. Keep pilot/exemptions disabled. Jira remains In Progress; FP-58 builds on this candidate but requires FP-57 delivery before its own release.
 
 - [x] Full Windows reboot verification: new boot at 1:38:34 PM confirmed; Desktop/Engine start, workload preservation, zero post-boot startup errors and container execution pass. Initial `docker info` timeout is preserved and explained; follow-up succeeds. Both one-time tasks removed. [Evidence](../docs/docker-startup-fix-2026-10-27.md).

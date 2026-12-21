@@ -21,6 +21,8 @@ Last consolidated: 2026-10-27. This file describes current state. Older chronolo
 
 - October 27 FP-57 seller profile improvements: resumable private drafts, owned/reviewed profile and cover photos, buyer preview, hours/landmark and website/Facebook/Instagram implemented in backend #64/frontend #60. 538 seller cases, lint/build and exact production-image rehearsal (18 browser/14 operational checks, restored private draft/photo) pass; FP-58 integration preserves live messaging and passes 206/305 units, 69 database and 26 browser cases. [Current source/evidence and limits](../docs/fp-57-profile-improvements-2026-10-27.md). Jira In Progress; no merge/deployment/production flag change, pilot/exemptions disabled.
 
+- 2026-12-21 — FP-57 backend `07291f1` and frontend `b5711e8` passed 40 seller unit tests, 48 HTTP/PostgreSQL cases, 18 desktop/mobile Chromium scenarios, frontend lint and build. These checks cover the PR scope. Unpublished galleries and offer photos remain separate. [Contract and rollout](../docs/deployment.md).
+
 - October 27 user-authorized Jira closeout: FP-66 marked Done; sprint 338 completed with all 3/3 items Done and no carryover. Sprint 339, Seller and Messaging, is active October 27–November 10 with FP-57 → FP-58. Browser updates and independent Jira readback verified. [Closeout record](../docs/sprint-338-closeout-2026-10-27.md).
 
 - Historical FP-57 initial publication and accepted staging checkpoint: [initial review](../docs/fp-57-review-publication-2026-10-27.md), [initial staging evidence](../docs/fp-57-final-verification-2026-10-27.md). The seller-profile improvement record above supersedes their application heads/counts; preserve their original evidence.
