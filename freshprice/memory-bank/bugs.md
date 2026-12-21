@@ -2,6 +2,8 @@
 
 Current as of 2026-10-27. Historical findings and their original status are preserved in [the archive](archive/bugs-through-2026-10-21.md). Do not treat old “unfixed” or “not deployed” entries there as current without checking the later resolution.
 
+- 2026-12-21 — [FP-58 fixed locally](../docs/api-routes.md#december-21-local-changes). Participant operators could see private complaint reasons in the report queue. A PostgreSQL regression reproduced the issue before the fix.
+
 - FP-58 WebSocket upgrade: instant seller/peer delivery, reconnect and missed-message recovery are verified with participant-only content-free events, two backend instances and database-listener recovery. A production rehearsal exposed redundant read/history refreshes; inbox-only events, additive inbox summary fields and atomic no-op read suppression correct the cause while preserving HTTP limits. 69 database/WebSocket and 26 desktop/mobile scenarios pass, plus full units/lint/build. [Current evidence and production-image outcome](../docs/fp-58-websocket-upgrade-2026-10-27.md). FP-57 prerequisite and production/pilot/device/browser/PWA gates remain open.
 
 - FP-57 seller-profile follow-up: private drafts/media, ownership, stale revisions, approval/suspension, old-client compatibility and data-preserving rollback are verified. Production images pass 18 browser/14 restart/restore checks including actual restored draft/photo reads. [Current evidence and limits](../docs/fp-57-profile-improvements-2026-10-27.md). Submitting still hides the current public version pending review; pending-public-revision editing, gallery/device/browser/PWA/live-pilot coverage remain open. Flags/exemptions remain disabled.
