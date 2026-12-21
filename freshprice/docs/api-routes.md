@@ -6,6 +6,11 @@ Last investigated: 2026-09-12 (budget reliability additions; other inventory ret
 
 FreshPrice uses `/api/freshprice/*` for app-owned APIs and `/api/platform/*` for shared auth, user, upload, community, and health APIs.
 
+## FP-69 wiki changes
+
+- FP-69 `PUT /api/freshprice/products/:id/wiki` requires `expectedRevisionId` from the loaded admin page. Send `null` for no page, `0` for a legacy page without history, or the numeric `wiki.lastApprovedRevisionId`. Missing or malformed values return 400. After locking the product and page, a mismatch returns 409 without a write. Copy local edits before reloading and reapplying them.
+- Canonical wiki links and language or regional sources must use HTTP(S) with no embedded credentials. The server checks every supplied URL, including additional links, for local hostnames and nonpublic IP literals. It does not perform DNS lookups or fetch links. Operators still need to verify accessibility and source quality. The coverage audit flags affected published pages for review without unpublishing them.
+
 ## Top-Level Relevant Namespaces
 
 | Prefix | Owner | Notes |
